@@ -19,3 +19,19 @@ A sleek, lightweight web application built with **Python**, **Streamlit**, and *
 1. Ensure your WireGuard network tunnel is up and running:
    ```bash
    sudo wg-quick up [config]
+
+
+## 📦 Installation & Local Run
+
+To run this dashboard locally on your machine, open your terminal and execute the following sequence:
+
+```bash
+# 1. Clone the repository
+git clone [https://github.com/kodjoagyemang/lab_asset_scanner.git](https://github.com/kodjoagyemang/lab_asset_scanner.git)
+cd lab_asset_scanner
+
+# 2. Install dependencies 
+pip install -r requirements.txt
+
+# 3. Launch the Streamlit application
+python3 -m streamlit run app.py
